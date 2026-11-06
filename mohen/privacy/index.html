@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="墨痕（Mohen）Android / iOS 应用隐私政策">
+<title>墨痕（Mohen）隐私政策</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #faf8f4;
+    --panel: #ffffff;
+    --text: #26282b;
+    --muted: #6b6f76;
+    --line: #e5e0d8;
+    --accent: #8c3a2b;
+    --accent-soft: #f3e9e4;
+    --code-bg: #f1eee8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121417;
+      --panel: #1a1d21;
+      --text: #e8e6e1;
+      --muted: #a0a4aa;
+      --line: #2c3036;
+      --accent: #d9a06b;
+      --accent-soft: #2a231d;
+      --code-bg: #23262b;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0 20px 72px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB",
+                 "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    font-size: 16px;
+    line-height: 1.85;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 820px; margin: 0 auto; }
+  header { padding: 56px 0 24px; border-bottom: 1px solid var(--line); }
+  .eyebrow {
+    display: inline-block;
+    font-size: 13px;
+    letter-spacing: .14em;
+    color: var(--accent);
+    background: var(--accent-soft);
+    border-radius: 999px;
+    padding: 2px 12px;
+  }
+  h1 { font-size: clamp(26px, 5vw, 34px); line-height: 1.35; margin: 18px 0 0; letter-spacing: .01em; }
+  h2 {
+    font-size: 21px;
+    margin: 48px 0 16px;
+    padding-left: 13px;
+    border-left: 3px solid var(--accent);
+    scroll-margin-top: 24px;
+  }
+  h3 { font-size: 17px; margin: 32px 0 12px; }
+  p { margin: 12px 0; }
+  a { color: var(--accent); text-decoration-color: color-mix(in srgb, var(--accent) 45%, transparent); }
+  a:hover { text-decoration-thickness: 2px; }
+  strong { font-weight: 650; }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 32px 0; }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: .9em;
+    background: var(--code-bg);
+    padding: 2px 6px;
+    border-radius: 5px;
+    overflow-wrap: anywhere;
+  }
+  ul, ol { padding-left: 24px; margin: 12px 0; }
+  li { margin: 6px 0; }
+  .meta {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 6px 16px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin: 24px 0;
+    font-size: 15px;
+  }
+  .meta dt { color: var(--muted); }
+  .meta dd { margin: 0; }
+  .toc {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    margin: 28px 0 8px;
+    padding: 12px 20px;
+    font-size: 15px;
+  }
+  .toc summary { cursor: pointer; color: var(--muted); }
+  .toc ol { margin: 12px 0 4px; padding-left: 22px; }
+  .toc li { margin: 4px 0; }
+  .table-scroll { overflow-x: auto; margin: 18px 0; -webkit-overflow-scrolling: touch; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; min-width: 520px; }
+  th, td { border: 1px solid var(--line); padding: 10px 13px; text-align: left; vertical-align: top; }
+  th { background: var(--panel); font-weight: 650; white-space: nowrap; }
+  tbody tr:nth-child(even) { background: color-mix(in srgb, var(--panel) 55%, transparent); }
+  footer {
+    margin-top: 56px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 14px;
+  }
+  @media (max-width: 640px) {
+    body { padding: 0 16px 48px; font-size: 15px; }
+    header { padding-top: 36px; }
+    h2 { margin-top: 38px; }
+    .meta { grid-template-columns: 1fr; gap: 2px; }
+    .meta dd { margin-bottom: 8px; }
+  }
+  @media print {
+    body { background: #fff; color: #000; }
+    .toc { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="eyebrow">PRIVACY POLICY</span>
+    <h1>墨痕（Mohen）隐私政策</h1>
+  </header>
+  <nav class="toc" aria-label="目录">
+    <details>
+      <summary>目录（11 节）</summary>
+      <ol><li><a href="#section-1">一、概述</a></li>
+      <li><a href="#section-2">二、我们不收集的信息</a></li>
+      <li><a href="#section-3">三、设备本地的数据与权限</a></li>
+      <li><a href="#section-4">四、云同步（可选功能，GitHub）</a></li>
+      <li><a href="#section-5">五、分享与意见反馈</a></li>
+      <li><a href="#section-6">六、第三方服务与 SDK</a></li>
+      <li><a href="#section-7">七、数据安全</a></li>
+      <li><a href="#section-8">八、你的权利</a></li>
+      <li><a href="#section-9">九、未成年人保护</a></li>
+      <li><a href="#section-10">十、本政策的更新</a></li>
+      <li><a href="#section-11">十一、联系我们</a></li></ol>
+    </details>
+  </nav>
+  <main>
+    <dl class="meta">
+      <dt>生效日期</dt><dd>2026 年 11 月 6 日</dd>
+      <dt>最后更新</dt><dd>2026 年 11 月 6 日</dd>
+      <dt>适用范围</dt><dd>墨痕（Mohen）Android / iOS 应用</dd>
+    </dl>
+    <hr>
+    <h2 id="section-1">一、概述</h2>
+    <p>墨痕（Mohen）是一款在设备本地整理书籍书页、对照片进行标注与编辑的工具类应用，由个人开发者运营（以下简称「我们」）。本应用<strong>不设账号体系，也不运营用于收集用户数据的后台服务器</strong>。</p>
+    <p>你的书籍、书页照片、笔迹标注等内容默认只保存在你自己的设备上，我们无法访问，也不会收集、存储或分析。只有在你主动连接 GitHub 并启用云同步时，相关内容才会上传至<strong>你本人指定的 GitHub 仓库</strong>（详见第四节）。不启用云同步，本应用可以完全离线使用，不会产生任何数据外传。</p>
+    <p>本政策说明本应用如何处理你的信息、使用哪些权限、以及在启用云同步时数据流向何处。请在使用云同步功能前仔细阅读。如你不同意本政策，请停止使用本应用；仅使用本地功能不会向外部传输你的数据。</p>
+    <h2 id="section-2">二、我们不收集的信息</h2>
+    <p>我们不会通过本应用收集以下信息：</p>
+    <ul>
+      <li>姓名、手机号、邮箱、身份证明等身份信息（使用本应用无需注册或登录）；</li>
+      <li>精确或粗略位置、通讯录、短信、通话记录、日历、剪贴板内容、浏览记录；</li>
+      <li>设备标识符（IMEI、Android ID、IDFA、OAID 等）、广告标识或用于用户画像的行为数据；</li>
+      <li>生物识别信息、健康信息、金融账户信息。</li>
+    </ul>
+    <p>本应用<strong>不集成广告、统计分析、崩溃上报、推送或用户画像类 SDK</strong>，不会读取与功能无关的系统数据。运行日志仅输出到设备本地，不会自动上传。</p>
+    <h2 id="section-3">三、设备本地的数据与权限</h2>
+    <h3>3.1 本地保存的数据</h3>
+    <div class="table-scroll"><table>
+      <thead><tr><th>数据</th><th>内容</th><th>存储位置</th></tr></thead>
+      <tbody>
+        <tr><td>书页图片</td><td>原图、编辑后的图片（含标注、旋转、压缩结果）</td><td>应用私有目录</td></tr>
+        <tr><td>书籍与书页信息</td><td>书名、描述、标识、排序、创建/更新时间、同步状态</td><td>设备本地数据库</td></tr>
+        <tr><td>应用偏好</td><td>主题、语言、网格列数、笔刷参数、水印与分享选项等</td><td>设备本地偏好存储</td></tr>
+        <tr><td>同步配置</td><td>GitHub 访问令牌、同步目标（所有者/仓库/分支）、自动同步开关</td><td>设备本地偏好存储（仅在你连接 GitHub 后产生）</td></tr>
+      </tbody>
+    </table></div>
+    <p>上述数据仅保存在本机，卸载应用时随应用数据一并删除。需要注意：Android 系统备份可能将应用数据备份到你所使用的系统云服务，如不希望如此，可在系统设置中关闭应用数据备份。</p>
+    <h3>3.2 申请的系统权限</h3>
+    <div class="table-scroll"><table>
+      <thead><tr><th>权限</th><th>用途</th><th>使用时机</th></tr></thead>
+      <tbody>
+        <tr><td>相机（Android <code>CAMERA</code> / iOS <code>NSCameraUsageDescription</code>）</td><td>拍摄书页、扫描纸质文档、抠取立体书封面</td><td>仅在你主动点击「拍照 / 扫描 / 抠图」时调用</td></tr>
+        <tr><td>读取照片（系统相册选择器 / 照片图库）</td><td>从相册选择要添加或编辑的图片</td><td>仅访问你主动选中的照片，不会扫描整个相册</td></tr>
+        <tr><td>写入相册（Android <code>WRITE_EXTERNAL_STORAGE</code>，仅 Android 9 及以下；iOS 照片添加权限）</td><td>将编辑后的页面保存到系统相册</td><td>仅在你点击「保存到相册」时申请</td></tr>
+        <tr><td>网络访问与网络状态（<code>INTERNET</code> / <code>ACCESS_NETWORK_STATE</code>）</td><td>GitHub 授权与同步、拉取云端封面和书页、判断当前是否为 Wi-Fi 以避免消耗移动数据</td><td>仅在启用云同步或需要拉取云端资源时</td></tr>
+      </tbody>
+    </table></div>
+    <p>本应用<strong>不申请</strong>位置、麦克风、蓝牙、通讯录、短信、电话、悬浮窗、后台自启动等权限。你可以随时在系统设置中撤回已授予的权限，撤回后对应功能将不可用，但不影响其余本地功能。</p>
+    <h3>3.3 设备端智能处理（Android 版本）</h3>
+    <p>从封面提取书名（文字识别）、纸质文档扫描、封面主体抠图等能力由设备上的 Google Play 服务（ML Kit）提供，<strong>在设备端完成处理</strong>。应用不会因为这些处理把你的图片上传给我们或其他第三方服务器，识别结果仅用于本应用内的命名与裁剪。相关系统组件自身的数据处理适用 Google 的相应条款。</p>
+    <h2 id="section-4">四、云同步（可选功能，GitHub）</h2>
+    <p>云同步默认关闭，仅在你在「设置 → GitHub」中主动连接后启用。</p>
+    <p><strong>授权方式</strong>：采用 GitHub OAuth 设备授权流程。应用会打开 <code>github.com/login/device</code>，由你在浏览器或 GitHub 客户端中完成授权。<strong>我们不会接触你的 GitHub 账号和密码</strong>，应用仅获得一个访问令牌，该令牌只保存在本机设备，用于向你自己的仓库发起 API 请求。</p>
+    <p><strong>同步目标</strong>：首次授权后，应用会在你的 GitHub 账号下自动创建一个<strong>私有仓库</strong> <code>mohen</code> 作为默认同步目标；所有者和仓库名、分支均可在设置中修改。</p>
+    <p><strong>可能上传的内容</strong>（均由你在本应用中创建）：</p>
+    <ul>
+      <li><code>books.json</code>：书籍索引与元数据；</li>
+      <li><code>pages.json</code>：书页信息（含书页描述文字，如有）；</li>
+      <li>书页图片、书籍封面图片（即你拍摄或选择、并可能带有标注的照片）；</li>
+      <li><code>sync.time</code>：同步时间标记。</li>
+    </ul>
+    <p>这些内容可能包含你拍摄的私人照片或书页中的文字，<strong>请你自行判断是否适合上传</strong>。同步通过 HTTPS 与 <code>github.com</code>（授权）及 <code>api.github.com</code>（读写仓库内容）通信；从云端显示封面或书页时，也仅访问你配置的 GitHub 仓库资源。</p>
+    <p><strong>自动同步</strong>：连接成功后默认在 Wi-Fi 下自动上传本地变更，可在设置中关闭；在移动数据网络下执行上传或批量下载前，应用会先向你确认。</p>
+    <p><strong>我们与这些数据的关系</strong>：我们没有自有服务端，不接收、不查看、不备份上述内容。仓库的可见性、共享范围与保留期限完全由你在 GitHub 上控制，并受 GitHub 隐私政策约束。若你把仓库设为公开或授权他人访问，相应内容将被他人看到，请谨慎设置。</p>
+    <p><strong>跨境传输</strong>：GitHub 的服务及服务器位于中国境外。启用云同步即表示你知悉并同意上述数据（含图片）传输至境外并由 GitHub 存储。你可以随时不启用或关闭同步；仅使用本地功能不会发生跨境传输。</p>
+    <p><strong>删除与撤回</strong>：</p>
+    <ul>
+      <li>在应用内删除书籍会删除本机文件，云端副本在<strong>下一次成功同步后</strong>删除；</li>
+      <li>「断开连接」仅移除本机保存的访问令牌与同步配置，<strong>不会删除云端仓库内容</strong>；</li>
+      <li>卸载应用不会删除云端数据。如需彻底删除，请到 GitHub 手动删除相应仓库或文件，并在 GitHub 的 OAuth 授权设置中撤销本应用的授权。</li>
+    </ul>
+    <p><strong>服务范围</strong>：当前版本仅支持 GitHub 同步。若后续版本接入 WebDAV 或其他网盘服务，我们会在启用前更新本政策并明确告知数据流向。</p>
+    <h2 id="section-5">五、分享与意见反馈</h2>
+    <ul>
+      <li><strong>分享</strong>：通过系统分享面板发送页面图片，可按你的设置附加封面、书名、应用名水印，以及书页描述文字（均可在设置中关闭）。内容只会发送给你主动选择的目标应用，我们不经手。</li>
+      <li><strong>意见反馈</strong>：调用系统邮件客户端撰写邮件，正文预填应用版本号与平台（Android / iOS）。<strong>应用不会自动发送任何内容</strong>，是否发送、发送什么由你决定。我们仅将你主动提供的信息用于回复与改进本应用，不作其他用途。</li>
+    </ul>
+    <h2 id="section-6">六、第三方服务与 SDK</h2>
+    <div class="table-scroll"><table>
+      <thead><tr><th>服务 / 组件</th><th>提供方</th><th>用途</th><th>涉及的数据</th></tr></thead>
+      <tbody>
+        <tr><td>GitHub 授权与 API</td><td>GitHub, Inc.</td><td>账号授权、仓库读写同步</td><td>访问令牌、书页与封面图片、书籍元数据（仅在你启用同步时）</td></tr>
+        <tr><td>Google Play 服务 / ML Kit</td><td>Google LLC</td><td>端侧文字识别、文档扫描、主体抠图（Android）</td><td>所选图片在设备端处理，不由应用上传</td></tr>
+        <tr><td>系统邮件客户端、系统分享面板、系统文件选择器</td><td>设备系统 / 你选择的应用</td><td>反馈、分享、选图与保存</td><td>由你主动触发并决定内容</td></tr>
+      </tbody>
+    </table></div>
+    <p>第三方链接：GitHub 隐私声明 <code><a href="https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement" rel="noopener">https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement</a></code>；Google 隐私政策 <code><a href="https://policies.google.com/privacy" rel="noopener">https://policies.google.com/privacy</a></code>。</p>
+    <p>本应用使用的其他开源库（Ktor、Coil、Room、DataStore、FileKit、Navigation3、Compose Multiplatform 等）为本地运行的功能库，不收集或上传你的数据。</p>
+    <h2 id="section-7">七、数据安全</h2>
+    <ul>
+      <li>本地数据存放于应用私有目录，外部应用无法直接读取；</li>
+      <li>与 GitHub 的通信全程使用 HTTPS；访问令牌只保存在本机，断开连接即清除；</li>
+      <li>应用不提供在线账号，因此不存在我们会发生的账号数据泄露。</li>
+    </ul>
+    <p>但任何存储与传输方式都无法保证绝对安全。请妥善保管设备锁屏密码、GitHub 账号与令牌，留意仓库可见性设置。我们建议不要在本应用中记录身份证、银行卡、密码等高敏感信息，尤其是已启用云同步时。</p>
+    <h2 id="section-8">八、你的权利</h2>
+    <div class="table-scroll"><table>
+      <thead><tr><th>权利</th><th>操作方式</th></tr></thead>
+      <tbody>
+        <tr><td>访问与导出</td><td>在本应用中查看全部本地内容；已同步内容可在你的 GitHub 仓库中查看和下载</td></tr>
+        <tr><td>更正与删除</td><td>在本应用中编辑或删除书籍、书页；卸载应用清除所有本地数据；云端数据到 GitHub 删除</td></tr>
+        <tr><td>撤回同意</td><td>设置中断开 GitHub 连接、关闭自动同步；在系统设置中撤回相机/相册权限；在 GitHub 撤销 OAuth 授权</td></tr>
+        <tr><td>注销账号</td><td>本应用无账号体系，无需注销</td></tr>
+      </tbody>
+    </table></div>
+    <p>如需我们协助处理上述请求或对本政策有疑问，请通过第十一节的联系方式与我们联系，我们将在十五个工作日内答复。</p>
+    <h2 id="section-9">九、未成年人保护</h2>
+    <p>本应用不面向不满十四周岁的儿童，我们也不会有意收集儿童的个人信息。若你是监护人，发现儿童在未经同意的情况下启用了云同步并上传了相关信息，请通过下方邮箱联系我们，并可在其 GitHub 账号中删除相应内容。</p>
+    <h2 id="section-10">十、本政策的更新</h2>
+    <p>我们可能因功能调整、法律法规变化或第三方服务变更而更新本政策，并更新文首的「最后更新」日期。涉及新增数据收集、新增第三方服务或跨境传输范围变化时，我们会在相关功能启用前以应用内提示等方式明确告知并重新征得你的同意。建议定期查阅本政策。</p>
+    <h2 id="section-11">十一、联系我们</h2>
+    <ul>
+      <li><strong>个人信息处理者</strong>：墨痕（Mohen）应用开发者（个人开发者）</li>
+      <li><strong>联系邮箱</strong>：cp.simplepeng@gmail.com</li>
+      <li><strong>应用内入口</strong>：设置 → 意见反馈</li>
+    </ul>
+    <p>如你认为本应用处理你的信息的行为违反相关法律法规，可先通过上述邮箱与我们沟通；我们也会配合适用的监管要求。</p>
+  </main>
+  <footer>
+    <p>墨痕（Mohen）· 隐私政策 · 如有疑问请邮件联系
+      <a href="mailto:cp.simplepeng@gmail.com">cp.simplepeng@gmail.com</a></p>
+  </footer>
+</div>
+</body>
+</html>
