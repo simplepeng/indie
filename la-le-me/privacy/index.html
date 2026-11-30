@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="拉了么隐私政策">
+<title>拉了么隐私政策</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #faf8f4;
+    --panel: #ffffff;
+    --text: #26282b;
+    --muted: #6b6f76;
+    --line: #e5e0d8;
+    --accent: #8c3a2b;
+    --accent-soft: #f3e9e4;
+    --code-bg: #f1eee8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121417;
+      --panel: #1a1d21;
+      --text: #e8e6e1;
+      --muted: #a0a4aa;
+      --line: #2c3036;
+      --accent: #d9a06b;
+      --accent-soft: #2a231d;
+      --code-bg: #23262b;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0 20px 72px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB",
+                 "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    font-size: 16px;
+    line-height: 1.85;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 820px; margin: 0 auto; }
+  header { padding: 56px 0 24px; border-bottom: 1px solid var(--line); }
+  .eyebrow {
+    display: inline-block;
+    font-size: 13px;
+    letter-spacing: .14em;
+    color: var(--accent);
+    background: var(--accent-soft);
+    border-radius: 999px;
+    padding: 2px 12px;
+  }
+  h1 { font-size: clamp(26px, 5vw, 34px); line-height: 1.35; margin: 18px 0 0; letter-spacing: .01em; }
+  h2 {
+    font-size: 21px;
+    margin: 48px 0 16px;
+    padding-left: 13px;
+    border-left: 3px solid var(--accent);
+    scroll-margin-top: 24px;
+  }
+  h3 { font-size: 17px; margin: 32px 0 12px; }
+  p { margin: 12px 0; }
+  a { color: var(--accent); text-decoration-color: color-mix(in srgb, var(--accent) 45%, transparent); }
+  a:hover { text-decoration-thickness: 2px; }
+  strong { font-weight: 650; }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 32px 0; }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: .9em;
+    background: var(--code-bg);
+    padding: 2px 6px;
+    border-radius: 5px;
+    overflow-wrap: anywhere;
+  }
+  ul, ol { padding-left: 24px; margin: 12px 0; }
+  li { margin: 6px 0; }
+  .meta {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 6px 16px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin: 24px 0;
+    font-size: 15px;
+  }
+  .meta dt { color: var(--muted); }
+  .meta dd { margin: 0; }
+  .toc {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    margin: 28px 0 8px;
+    padding: 12px 20px;
+    font-size: 15px;
+  }
+  .toc summary { cursor: pointer; color: var(--muted); }
+  .toc ol { margin: 12px 0 4px; padding-left: 22px; }
+  .toc li { margin: 4px 0; }
+  .table-scroll { overflow-x: auto; margin: 18px 0; -webkit-overflow-scrolling: touch; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; min-width: 520px; }
+  th, td { border: 1px solid var(--line); padding: 10px 13px; text-align: left; vertical-align: top; }
+  th { background: var(--panel); font-weight: 650; white-space: nowrap; }
+  tbody tr:nth-child(even) { background: color-mix(in srgb, var(--panel) 55%, transparent); }
+  footer {
+    margin-top: 56px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 14px;
+  }
+  @media (max-width: 640px) {
+    body { padding: 0 16px 48px; font-size: 15px; }
+    header { padding-top: 36px; }
+    h2 { margin-top: 38px; }
+    .meta { grid-template-columns: 1fr; gap: 2px; }
+    .meta dd { margin-bottom: 8px; }
+  }
+  @media print {
+    body { background: #fff; color: #000; }
+    .toc { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="eyebrow">PRIVACY POLICY</span>
+    <h1>拉了么隐私政策</h1>
+  </header>
+  <nav class="toc" aria-label="目录">
+    <details>
+      <summary>目录（14 节）</summary>
+      <ol><li><a href="#section-1">一、概述</a></li>
+<li><a href="#section-2">二、我们不收集的信息</a></li>
+<li><a href="#section-3">三、保存在设备本地的数据</a></li>
+<li><a href="#section-4">四、设备权限与系统能力</a></li>
+<li><a href="#section-5">五、记录中、通知与提醒</a></li>
+<li><a href="#section-6">六、AI 分析（可选，连接你选择的服务）</a></li>
+<li><a href="#section-7">七、导出、导入与分享</a></li>
+<li><a href="#section-8">八、第三方服务与 SDK</a></li>
+<li><a href="#section-9">九、数据安全</a></li>
+<li><a href="#section-10">十、数据保留、删除与你的权利</a></li>
+<li><a href="#section-11">十一、未成年人保护</a></li>
+<li><a href="#section-12">十二、医疗免责声明</a></li>
+<li><a href="#section-13">十三、本政策的更新</a></li>
+<li><a href="#section-14">十四、联系我们</a></li></ol>
+    </details>
+  </nav>
+  <main>
+    <dl class="meta">
+      <dt>生效日期</dt><dd>2026 年 11 月 30 日</dd>
+      <dt>最后更新</dt><dd>2026 年 11 月 30 日</dd>
+      <dt>适用范围</dt><dd>拉了么 Android / iOS 应用</dd>
+    </dl>
+    <hr>
+<hr>
+<h2 id="section-1">一、概述</h2>
+<p>拉了么是一款帮助你记录每日排便情况（次数、时间、形状、颜色、排出感受等）的工具类应用，由个人开发者运营（以下简称「我们」）。本应用<strong>不设账号体系，当前版本也不包含由我们运营的后台服务器</strong>。</p>
+<p>你的记录默认只保存在你自己的设备上，我们无法访问，也不会收集、存储或分析。只有在你主动使用 AI 解读、AI 润色、导出或意见反馈时，相关数据才会离开设备，且发往何处由你决定（详见第六、七、八节）。除此之外，应用不会自动上传你的记录。</p>
+<p>本应用不是医疗器械，不能用于疾病诊断或治疗（详见第十二节）。如你不同意本政策，请停止使用本应用；仅使用本地记录功能不会向外部传输你的数据。</p>
+<h2 id="section-2">二、我们不收集的信息</h2>
+<p>我们不会通过本应用收集或上传以下信息：</p>
+<ul>
+  <li>姓名、手机号、邮箱、身份证件等身份信息（使用本应用无需注册或登录）；</li>
+  <li>精确或粗略位置、通讯录、短信、通话记录、相册、麦克风、剪贴板、浏览记录；</li>
+  <li>设备标识符（IMEI、Android ID、IDFA、OAID 等）、广告标识或用于用户画像的行为数据；</li>
+  <li>你的排便记录、备注或健康信息的服务器副本。</li>
+</ul>
+<p>本应用<strong>不集成广告、统计分析、崩溃上报、推送或用户画像类 SDK</strong>。应用运行日志仅输出到设备本地，不会自动上传。应用商店、系统或设备厂商可能自行收集安装与运行信息，那部分适用其各自的隐私政策，不由本应用控制。</p>
+<h2 id="section-3">三、保存在设备本地的数据</h2>
+<h3>3.1 记录与设置</h3>
+<div class="table-scroll"><table>
+<thead><tr><th>数据</th><th>内容</th><th>存储位置</th></tr></thead>
+<tbody>
+<tr><td>排便记录</td><td>开始与结束时间、时长、本地日期、布里斯托形状、颜色、排出感受、分量、是否见血 / 有黏液 / 没排干净 / 有便意但没排出、备注、记录来源、创建与修改时间、删除标记</td><td>应用私有数据库（Room / SQLite）</td></tr>
+<tr><td>应用设置</td><td>误触阈值、超时提醒开关与时长、震动、夸夸与分析开关、导出格式与润色开关、自定义提示词、进行中的会话开始时间、通知权限说明是否已展示、测试模块展开状态</td><td>应用私有偏好存储（DataStore）</td></tr>
+<tr><td>专注模式</td><td>是否开启、你选择限制的应用包名列表</td><td>应用私有偏好存储（DataStore）</td></tr>
+<tr><td>AI 服务配置</td><td>你填写的服务名称、地址、API Key、模型名、当前选中项</td><td>应用私有数据库（Room / SQLite）</td></tr>
+</tbody></table></div>
+<p>上述数据仅保存在本机。Android 上数据库与偏好文件位于应用私有目录；iOS 上位于应用沙盒的 Documents 目录。卸载应用时，这些数据随应用一并删除。</p>
+<p>需要注意：Android 的应用备份默认开启，iOS 的 Documents 目录默认参与 iCloud / iTunes 备份。也就是说，系统备份可能把你上面的数据备份到你使用的云服务（如 Google、设备厂商云服务、iCloud）。这由操作系统与你的备份设置决定，不经过我们。如不希望如此，可在系统设置中关闭本应用的备份。</p>
+<h3>3.2 应用不保存的内容</h3>
+<ul>
+  <li>AI 解读与润色的返回结果只在当前页面显示，不写入记录；</li>
+  <li>导出文件写入系统缓存或临时目录，交给分享目标后由系统回收；</li>
+  <li>应用不保存你的通讯录、照片、位置、麦克风录音等与记录无关的内容。</li>
+</ul>
+<h2 id="section-4">四、设备权限与系统能力</h2>
+<div class="table-scroll"><table>
+<thead><tr><th>权限 / 能力</th><th>用途</th><th>触发时机与说明</th></tr></thead>
+<tbody>
+<tr><td>网络 <code>INTERNET</code></td><td>连接你自行配置的 AI 服务（OpenAI 兼容接口）</td><td>仅在你打开 AI 解读或使用导出润色时；不连接我们的服务器</td></tr>
+<tr><td>通知 <code>POST_NOTIFICATIONS</code></td><td>显示「记录中」常驻通知</td><td>首次开始记录前解释并询问；拒绝后仍可记录，只是不显示通知</td></tr>
+<tr><td>前台服务 <code>FOREGROUND_SERVICE</code> / <code>FOREGROUND_SERVICE_SPECIAL_USE</code></td><td>记录期间保持进程存活，使计时、超时提醒与专注监控按时触发</td><td>仅在记录会话期间；结束即停止</td></tr>
+<tr><td>震动 <code>VIBRATE</code></td><td>超时提醒时震动</td><td>仅在提醒触发时，可在设置中关闭</td></tr>
+<tr><td>悬浮窗 <code>SYSTEM_ALERT_WINDOW</code></td><td>超时提醒、专注提示以系统悬浮层显示</td><td>特殊权限，需你在系统设置中手动授予；拒绝后无法在其他应用上层提醒，超时提醒会退回应用内弹窗</td></tr>
+<tr><td>使用情况访问 <code>PACKAGE_USAGE_STATS</code></td><td>专注模式下判断当前前台应用，判断你是否打开了限制名单里的应用；列出可选择的桌面应用</td><td>特殊权限，需你在系统设置中手动授予；不读取使用时长、不记录历史、不上传</td></tr>
+<tr><td>通知提升 <code>POST_PROMOTED_NOTIFICATIONS</code></td><td>尝试把「记录中」通知提升为系统重点展示</td><td>仅在系统支持时生效；系统可以拒绝，拒绝后只是普通通知</td></tr>
+<tr><td>系统闹钟（Android <code>AlarmManager</code> / iOS AlarmKit）</td><td>进程被杀或被冻结时仍能按时弹出超时提醒</td><td>仅在开启超时提醒且记录进行中时；Android 会在状态栏显示闹钟图标</td></tr>
+<tr><td>本地网络（iOS <code>NSLocalNetworkUsageDescription</code>）</td><td>连接你填写在局域网内的 AI 服务（如 Ollama）</td><td>仅在你配置并调用局域网服务时</td></tr>
+</tbody></table></div>
+<p>本应用不申请相机、相册、位置、麦克风、通讯录、短信、电话、日历、蓝牙等权限。你可以随时在系统设置中撤回上述权限；撤回后对应功能不可用，但不影响其余本地记录功能。</p>
+<h2 id="section-5">五、记录中、通知与提醒</h2>
+<ul>
+  <li>开始记录后，应用会显示一条「记录中」通知，并启动一个仅用于保活的前台服务。通知包含开始时间与计时，默认在锁屏上可见（系统通知可见性设置为公开）。如你不想在锁屏显示，可在系统通知设置中把本应用的通知设为隐藏敏感内容。</li>
+  <li>超时提醒只提醒、不自动结束记录；结束时刻由你长按主按钮决定。提醒可能以系统悬浮层、系统闹钟或提醒、应用内弹窗呈现，并可能伴随震动。</li>
+  <li>专注模式开启后，应用通过使用情况访问判断当前前台应用。当你打开限制名单中的应用时，会显示一个提示层，提醒你回到计时；提示内容不包含其他应用的使用记录。限制名单仅保存在本机。</li>
+  <li>以上能力都不改变记录的本地存储位置，也不会把记录上传。</li>
+</ul>
+<h2 id="section-6">六、AI 分析（可选，连接你选择的服务）</h2>
+<p>本应用的 AI 解读与导出润色<strong>不使用我们提供的 AI 服务</strong>，而是连接你自己填写的一个 OpenAI 兼容接口（例如你自建或购买的服务、局域网内的 Ollama / LM Studio 等）。</p>
+<ul>
+  <li><strong>AI 解读</strong>：当你打开某段记录的「AI 解读」时，应用会把该时间范围的统计与逐条明细发送给你选中的服务。明细包括日期、形状、颜色、排出感受、分量、警示标记，以及备注的前 40 个字符；单日解读还会附带前 7 天的聚合对照（次数、天数、警示条数、形状分布），不含逐条明细。不会发送你的姓名、账号、设备标识或精确时间。</li>
+  <li><strong>导出润色</strong>：当你对文字摘要选择「AI 润色」时，应用只发送统计段（次数、天数、形状与性状汇总、排出感受、警示计数），<strong>不发送备注</strong>；备注与「非诊断」声明由应用在本机拼回。</li>
+  <li><strong>API Key</strong>：你填写的 API Key 以明文保存在应用私有数据库中，仅用于向你配置的服务发起请求（作为 <code>Authorization</code> 请求头），不会发送给我们。建议使用权限受限、可随时撤销的 Key。</li>
+  <li><strong>服务方与跨境传输</strong>：你选择的服务可能位于中国境外，其对数据的处理适用该服务方的隐私政策与所在地法律。请在使用前自行确认该服务是否可信、是否会将你的数据用于训练或其他用途。我们无法控制、也无法查看这些数据。</li>
+  <li><strong>自定义提示词</strong>：你在设置中修改的分析提示词与润色提示词仅保存在本机，并会随请求发送给你选择的服务。</li>
+  <li><strong>关闭方式</strong>：不配置 AI 服务、不打开 AI 解读、不使用 AI 润色，应用就不会发起任何 AI 网络请求。</li>
+</ul>
+<p>当前版本不包含我们自有的 AI 代理或中转服务器；如果未来增加，我们会在启用前更新本政策并另行征得你的同意。</p>
+<h2 id="section-7">七、导出、导入与分享</h2>
+<ul>
+  <li><strong>导出</strong>：你可以把记录导出为 CSV、JSON 或文字摘要，并通过系统分享面板发送给你选择的应用（如微信、邮件、网盘）。CSV 与 JSON 包含完整记录与备注；文字摘要最多包含最近 3 条备注。文件先写入应用缓存（Android）或临时目录（iOS），分享后由系统回收。<strong>导出内容可能包含敏感健康信息，请确认分享对象。</strong></li>
+  <li><strong>导入</strong>：你可以通过系统文件选择器选择此前导出的 JSON 文件。应用只读取你选中的文件，并按记录标识合并到本机数据库；本机已删除的记录不会被导入复活。导入文件不会被上传。</li>
+  <li><strong>分享</strong>：应用不运营分享服务，内容只会发送给你在系统面板中选择的目标应用；我们不经手，也无法撤回。</li>
+  <li><strong>反馈</strong>：设置页的「用户反馈」会打开系统邮件编辑页，收件人为 <code>cp.simplepeng@gmail.com</code>，正文预填 App 版本、系统版本与设备机型，供排查问题。<strong>应用不会自动发送邮件</strong>，是否发送、是否保留这些诊断信息由你决定。</li>
+</ul>
+<h2 id="section-8">八、第三方服务与 SDK</h2>
+<div class="table-scroll"><table>
+<thead><tr><th>服务 / 组件</th><th>提供方</th><th>用途</th><th>涉及的数据</th></tr></thead>
+<tbody>
+<tr><td>你选择的 AI 服务</td><td>由你填写（可能是第三方服务或你自建）</td><td>AI 解读、导出润色</td><td>见第六节；仅在你主动使用时发送</td></tr>
+<tr><td>系统分享面板、系统文件选择器、系统邮件客户端</td><td>设备系统 / 你选择的应用</td><td>导出、分享、导入、反馈</td><td>由你主动触发并决定内容</td></tr>
+<tr><td>操作系统备份</td><td>Google / 设备厂商 / Apple</td><td>系统级应用数据备份（如开启）</td><td>应用私有数据；可在系统设置中关闭</td></tr>
+<tr><td>系统闹钟或提醒（Android AlarmManager、iOS AlarmKit）</td><td>设备系统</td><td>超时提醒的兜底触发</td><td>仅提醒时间与提示文案，不含记录明细</td></tr>
+</tbody></table></div>
+<p>本应用不集成广告、统计、崩溃上报、推送或用户画像 SDK。使用的开源库（Compose Multiplatform、Ktor、Room、DataStore、kotlinx-datetime 等）仅在设备本地运行，不收集或上传你的数据。</p>
+<h2 id="section-9">九、数据安全</h2>
+<ul>
+  <li>记录、设置与 AI 配置保存在应用私有目录，其他应用无法直接读取；</li>
+  <li>应用不提供账号，因此不存在我们会发生的账号数据泄露；</li>
+  <li>与你配置的 AI 服务通信时，如地址为 <code>https://</code> 则全程加密；如你填写 <code>http://</code>（常见于局域网自建服务），数据会在该网络内以明文传输，请自行评估风险；</li>
+  <li>API Key 以明文保存在本机数据库，设备被解锁或被备份时可能被读取，请为设备设置锁屏密码，并定期在服务方撤销不再使用的 Key。</li>
+</ul>
+<p>任何存储与传输方式都无法保证绝对安全。请妥善保管设备与备份，避免在备注中填写身份证号、银行卡号、密码等与记录无关的高敏感信息。</p>
+<h2 id="section-10">十、数据保留、删除与你的权利</h2>
+<ul>
+  <li><strong>保留期限</strong>：记录保存在本机，直到你在应用内删除或卸载应用。AI 服务方对其收到的数据的保留期限由其政策决定；邮件反馈保留在我们的邮箱中，直到不再需要。</li>
+  <li><strong>删除记录</strong>：在应用内删除后，记录会立即从列表与统计中移除。为支持「撤销删除」与将来的多端同步，应用会在本机保留一条带删除标记的数据行；它不会显示、不会计入统计，卸载应用后随应用数据一并清除。物理擦除策略将在同步功能上线前另行明确。</li>
+  <li><strong>卸载</strong>：卸载应用会删除本机应用数据（包括记录、设置与 AI 配置）。系统云备份中的副本需你在系统备份设置中删除。</li>
+  <li><strong>导出与更正</strong>：你可以随时导出全部记录，或在详情页修改记录内容。</li>
+  <li><strong>撤回授权</strong>：可在系统设置中撤回通知、悬浮窗、使用情况访问等权限，或在应用内关闭专注模式、超时提醒、AI 功能；撤回不影响已保存的本地记录。</li>
+  <li><strong>账号注销</strong>：本应用无账号体系，无需注销。</li>
+</ul>
+<p>如需我们协助处理上述请求，请通过第十四节的邮箱联系，我们将在十五个工作日内答复。</p>
+<h2 id="section-11">十一、未成年人保护</h2>
+<p>本应用不面向不满十四周岁的儿童，我们也不会主动收集儿童的个人信息。排便记录可能属于健康信息，未成年人应在监护人指导下使用。若你是监护人，发现儿童在未经同意的情况下使用了本应用，请通过下方邮箱联系我们；你也可以直接卸载应用以清除本机数据。</p>
+<h2 id="section-12">十二、医疗免责声明</h2>
+<p>本应用是一款记录与统计工具，<strong>不是医疗器械，不提供疾病诊断、治疗建议或用药建议</strong>。应用内的统计、提示与 AI 生成内容仅供参考，可能不准确或不完整，不能替代医生的面诊、检查与诊断。若出现便血、黑便、灰白便、持续腹痛、体重明显下降等情况，请及时就医；如遇紧急情况，请立即联系当地急救服务。</p>
+<h2 id="section-13">十三、本政策的更新</h2>
+<p>我们可能因功能调整、法律法规变化或第三方服务变更而更新本政策，并更新文首的「最后更新」日期。涉及新增数据收集、新增第三方服务或数据流向变化时，我们会在相关功能启用前以应用内提示或商店更新说明等方式告知。建议定期查阅本政策。</p>
+<h2 id="section-14">十四、联系我们</h2>
+<ul>
+  <li><strong>个人信息处理者</strong>：拉了么应用开发者（个人开发者）</li>
+  <li><strong>联系邮箱</strong>：cp.simplepeng@gmail.com</li>
+  <li><strong>应用内入口</strong>：设置 → 用户反馈</li>
+</ul>
+<p>如你认为本应用处理你的信息的行为违反相关法律法规，可先通过上述邮箱与我们沟通；我们也会配合适用的监管要求。</p>
+  </main>
+  <footer>
+    <p>拉了么 · 隐私政策 · 如有疑问请邮件联系
+      <a href="mailto:cp.simplepeng@gmail.com">cp.simplepeng@gmail.com</a></p>
+  </footer>
+</div>
+</body>
+</html>
